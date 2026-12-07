@@ -2012,6 +2012,10 @@ android_app_import {
     name: "NTGallery",
     owner: "oneplus",
     apk: "proprietary/system_ext/priv-app/NTGallery/NTGallery.apk",
+    overrides: [
+        "Glimpse",
+        "Gallery2",
+    ],
     certificate: "platform",
     dex_preopt: {
         enabled: false,
