@@ -235,6 +235,8 @@ PRODUCT_PACKAGES += \
     libalogencrypt \
     libarcsoft_hdr_couple_api_V2 \
     libstblur_api \
+    NTGallery \
+    NTGalleryMediaProxy \
     OplusAppPlatform \
     OplusCamera \
     com.oplus.camera.unit.sdk.adapter \
